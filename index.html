@@ -7,6 +7,7 @@
   <meta name="theme-color" content="#102b50">
   <title>رامین سادات | بررسی و مقایسه محصولات</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="store.css">
 </head>
 <body>
 <header class="site-header">
@@ -17,13 +18,12 @@
     </a>
     <button class="menu-toggle" id="menuToggle" aria-label="باز کردن فهرست" aria-expanded="false">☰</button>
     <nav id="mainNav">
-      <a href="#home">خانه</a><a href="#categories">دسته‌بندی‌ها</a><a href="#latest">آخرین مطالب</a>
+      <a href="#home">خانه</a><a href="#categories">دسته‌بندی‌ها</a><a href="#store">فروشگاه</a><a href="#latest">آخرین مطالب</a>
       <a href="#about">درباره ما</a><a href="#contact">ارتباط</a>
     </nav>
     <a class="nav-cta" href="https://t.me/raminsadat729" target="_blank" rel="noopener">کانال تلگرام ↗</a>
   </div>
 </header>
-
 <main id="home">
   <section class="hero">
     <div class="hero-glow"></div>
@@ -46,7 +46,6 @@
       </div>
     </div>
   </section>
-
   <section class="trust-strip">
     <div class="container trust-grid">
       <div><b>بررسی</b><span>نگاه دقیق به ویژگی‌ها</span></div>
@@ -54,7 +53,6 @@
       <div><b>راهنمای خرید</b><span>تصمیم‌گیری آگاهانه‌تر</span></div>
     </div>
   </section>
-
   <section class="section container" id="categories">
     <div class="section-heading"><div><span class="eyebrow">EXPLORE TOPICS</span><h2>دسته‌بندی‌های اصلی</h2></div><p>مطالب موردنظرت را از میان موضوعات مختلف پیدا کن.</p></div>
     <div class="category-grid">
@@ -63,6 +61,29 @@
       <a class="category-card deals" href="#latest" data-filter="تخفیف و خرید هوشمند"><span class="cat-number">03</span><span class="cat-icon">％</span><h3>تخفیف و خرید هوشمند</h3><p>فرصت‌ها و نکته‌های خرید</p><span class="cat-arrow">←</span></a>
       <a class="category-card home" href="#latest" data-filter="خانه و زندگی"><span class="cat-number">04</span><span class="cat-icon">⌂</span><h3>خانه و زندگی</h3><p>محصولات کاربردی روزمره</p><span class="cat-arrow">←</span></a>
       <a class="category-card style" href="#latest" data-filter="پوشاک و سبک زندگی"><span class="cat-number">05</span><span class="cat-icon">◇</span><h3>پوشاک و سبک زندگی</h3><p>انتخاب‌ها و معرفی‌های کاربردی</p><span class="cat-arrow">←</span></a>
+    </div>
+  </section>
+
+  <section class="store-section" id="store">
+    <div class="container">
+      <div class="section-heading">
+        <div><span class="eyebrow">CURATED PRODUCTS</span><h2>فروشگاه محصولات</h2></div>
+        <p>محصولات منتخب را ببین، مشخصات را بررسی کن و سپس برای مشاهده جزئیات به فروشنده برو.</p>
+      </div>
+      <div class="store-toolbar">
+        <label class="store-search-label" for="storeSearch">جست‌وجوی محصول</label>
+        <input id="storeSearch" class="store-search" type="search" placeholder="نام محصول را بنویس...">
+        <select id="storeCategory" class="store-select" aria-label="دسته‌بندی محصولات">
+          <option value="همه">همه دسته‌ها</option>
+          <option value="زیبایی و آرایشی">زیبایی و آرایشی</option>
+          <option value="دیجیتال و الکترونیک">دیجیتال و الکترونیک</option>
+          <option value="خانه و زندگی">خانه و زندگی</option>
+          <option value="پوشاک و سبک زندگی">پوشاک و سبک زندگی</option>
+          <option value="زیورآلات و لوازم جانبی">زیورآلات و لوازم جانبی</option>
+        </select>
+      </div>
+      <div class="store-grid" id="storeGrid" aria-live="polite"></div>
+      <p class="store-disclosure">شفافیت همکاری در فروش: بعضی لینک‌های این فروشگاه ممکن است لینک همکاری در فروش باشند. در صورت خرید از طریق آن‌ها، ممکن است کمیسیون دریافت کنیم؛ این موضوع هزینه اضافه‌ای برای خریدار ایجاد نمی‌کند.</p>
     </div>
   </section>
 
@@ -84,21 +105,19 @@
       <p class="content-note">این کارت‌ها نمونه‌های اولیه طراحی هستند؛ مطالب واقعی و بررسی‌های اختصاصی بعداً جایگزین می‌شوند.</p>
     </div>
   </section>
-
   <section class="about-section container" id="about">
     <div class="about-mark">RS<span>®</span></div>
     <div class="about-copy"><span class="eyebrow">ABOUT THE BRAND</span><h2>شناخت بیشتر،<br>انتخاب بهتر.</h2><p>Ramin Sadat یک بستر محتوایی برای معرفی، بررسی و مقایسه محصولات است. هدف ما ارائه اطلاعات روشن و کاربردی است تا مخاطب بتواند پیش از خرید، گزینه‌ها را بهتر بشناسد.</p><a class="text-link" href="https://t.me/raminsadat729" target="_blank" rel="noopener">همراه ما در تلگرام <span>↗</span></a></div>
     <div class="about-side"><span>OUR APPROACH</span><b>01 / بررسی</b><b>02 / مقایسه</b><b>03 / انتخاب آگاهانه</b><div class="side-line"></div><small>RAMIN SADAT · EST. 2026</small></div>
   </section>
-
   <section class="contact-band" id="contact">
     <div class="container contact-inner"><div><span class="eyebrow">STAY CONNECTED</span><h2>با ما در ارتباط باش.</h2><p>برای دیدن مطالب تازه و دریافت اطلاعیه‌ها، به کانال تلگرام ما بپیوند.</p></div><a class="button button-gold" href="https://t.me/raminsadat729" target="_blank" rel="noopener">ورود به کانال تلگرام ↗</a></div>
   </section>
 </main>
-
 <footer class="footer">
   <div class="container footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">RS</span><span class="brand-copy"><strong>RAMIN SADAT</strong><small>بررسی و مقایسه محصولات</small></span></a><p>© 2026 Ramin Sadat. تمام حقوق محفوظ است.</p><a href="#home">بازگشت به بالا ↑</a></div>
 </footer>
 <script src="script.js"></script>
+<script src="store.js"></script>
 </body>
 </html>
